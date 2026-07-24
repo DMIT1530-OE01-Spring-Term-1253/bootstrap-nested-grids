@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Additional Information -->
+    <meta name="author" content="">
+    <meta name="description" content="">
+    <title>26 - Nested Grid Layouts</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- We won't use the JavaScript library for this demo. -->
+</head>
+
+<body>
+    <main class="container py-5">
+        <section class="row py-5">
+            <h1 class="display-2 text-center mb-5">Ode Tae The Heilans</h1>
+            <!-- we can use the order property here because a row is a flex container. However, there is a limit as to how many times we can at once (up to 5). -->
+            <img class="img-fluid rounded col-xl-6 order-xl-2 mb-3 mb-xl-0" src="img/wee-coo.webp"
+                alt="A wee hielan coo.">
+            <img class="img-fluid rounded col-md-6 col-xl-3 order-xl-1 mb-3 mb-xl-0" src="img/craig.webp"
+                alt="A view of the sea.">
+            <img class="img-fluid rounded col-md-6 col-xl-3 order-xl-3" src="img/burnie.webp" alt="A view of the sea.">
+        </section>
+
+        <!-- outer row -->
+        <section class="row">
+            <h2 class="display-3 text-center mb-5">Haste Ye Back</h2>
+            <div class="col-lg-6">
+                <img class="img-fluid rounded" src="img/bothie.webp" alt="A farm house">
+            </div>
+            <div class="col-lg-6">
+                <!-- first inner row-->
+                <div class="row">
+                    <img class="img-fluid rounded col-md-6 mt-3 mt-lg-0" src="img/braes.webp"
+                        alt="stream through the mountains">
+                    <img class="img-fluid rounded col-md-6 mt-3 mt-lg-0" src="img/nook.webp" alt="reading nook/table">
+                </div>
+                <!-- second inner row -->
+                <div class="row mt-lg-2">
+                    <img class="img-fluid rounded col-md-6 mt-3 mt-lg-4" src="img/blade.webp" alt="dewy leaves">
+                    <img class="img-fluid rounded col-md-6 mt-3 mt-lg-4" src="img/hauns.webp"
+                        alt="couple holding hands in the air">
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+</body>
+
+</html>
